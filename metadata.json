@@ -1,0 +1,8 @@
+
+{
+  "name": "Z2U Marketplace Clone",
+  "description": "A high-performance gaming marketplace clone featuring game currency, accounts, and item trading with AI-powered support assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
